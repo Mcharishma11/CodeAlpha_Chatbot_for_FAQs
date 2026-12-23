@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Knowledge Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="chat-card">
+    <header class="chat-header">
+      <div class="title-group">
+        <span class="status-dot"></span>
+        <div>
+          <h1>AI Knowledge Assistant</h1>
+          <p class="subtitle">NLP • TF-IDF &amp; Cosine Similarity</p>
+        </div>
+      </div>
+      <button id="clear-btn" type="button" class="clear-btn">Clear</button>
+    </header>
+
+    <div id="suggestions" class="suggestions"></div>
+
+    <div id="messages" class="messages">
+      <div class="msg bot">
+        <p>Hi! Tap a topic above or ask your own question about AI, NLP, or the internship.</p>
+      </div>
+    </div>
+
+    <form id="chat-form" class="input-row">
+      <input id="user-input" type="text" placeholder="Ask a question..." autocomplete="off" required />
+      <button type="submit" class="send-btn" aria-label="Send">&#10148;</button>
+    </form>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

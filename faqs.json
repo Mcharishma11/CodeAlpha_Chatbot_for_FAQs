@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What does Artificial Intelligence mean?",
+    "answer": "Artificial Intelligence refers to software and machines designed to handle tasks that normally rely on human thinking—such as recognizing patterns, solving problems, and understanding language."
+  },
+  {
+    "question": "How is Machine Learning different from traditional coding?",
+    "answer": "In traditional coding, a developer writes explicit rules for every scenario. In Machine Learning, a model discovers patterns directly from training examples to make predictions on new inputs."
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "answer": "NLP is the field of AI focused on helping computers process, analyze, and respond to everyday human text and speech."
+  },
+  {
+    "question": "How does this chatbot pick the right answer?",
+    "answer": "First, it cleans your sentence by splitting words, removing common filler words, and reducing words to their dictionary root. Then it converts the text into TF-IDF weights and uses cosine similarity to find the closest stored question."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF (Term Frequency-Inverse Document Frequency) scores how important a word is in a specific question compared to the rest of the dataset, giving rare, meaningful keywords higher weight."
+  },
+  {
+    "question": "Why use lemmatization instead of stemming?",
+    "answer": "Stemming chops off word endings quickly using rough rules, which can leave incomplete words. Lemmatization checks vocabulary and grammar context to return a real base word, like turning 'running' into 'run'."
+  },
+  {
+    "question": "Which tools power this web app?",
+    "answer": "The backend runs on Python and Flask, text processing and similarity scoring use NLTK and scikit-learn, and the chat interface is built with HTML, CSS, and JavaScript."
+  },
+  {
+    "question": "What are the requirements to complete the CodeAlpha internship?",
+    "answer": "Interns need to finish at least 2 or 3 tasks in their track, push the code to GitHub under the CodeAlpha_ProjectName format, post a demo video on LinkedIn tagging @CodeAlpha, and submit the links through the WhatsApp form."
+  }
+]
